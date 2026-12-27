@@ -1,0 +1,16 @@
+# Configuration locale contenant les identifiants de la base
+/config/db.php
+
+# Fichiers d'environnement
+.env
+.env.*
+
+# Configuration IDE locale
+.vscode/
+.idea/
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
